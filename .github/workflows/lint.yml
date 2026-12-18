@@ -36,7 +36,7 @@ jobs:
           fail_level: error
           filter_mode: nofilter
 
-      - uses: reviewdog/action-yamllint@3224b47de22a2fd9c8c0fbc120e6d0049d1f5060 # v1
+      - uses: reviewdog/action-yamllint@e5db7c3d66cd768d5f96082a8f964f8bdeef9130 # v1
         with:
           reporter: github-check
           fail_level: error
