@@ -30,7 +30,7 @@ jobs:
       - name: golangci-lint
         run: golangci-lint run
 
-      - uses: reviewdog/action-actionlint@6a9ff88b9bb9c12ff3d7340e267f0f59effaa7cd # v1
+      - uses: reviewdog/action-actionlint@63472f129a96809089d4399247e62e489ab2d3ec # v1
         with:
           reporter: github-check
           fail_level: error
